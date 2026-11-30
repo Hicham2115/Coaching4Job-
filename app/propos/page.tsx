@@ -441,7 +441,7 @@ export default function ProposPage() {
                 <p className="mt-6 text-base text-white/90">Prêt à faire vos premiers pas dans le monde professionnel ?</p>
                 <Link
                   href="/#contact"
-                  className="mt-3 flex min-h-12 w-full items-center justify-between gap-4 rounded-full bg-brand-yellow px-6 py-3 text-left text-base sm:inline-flex sm:w-auto sm:justify-center sm:text-center font-bold text-brand-ink transition-transform hover:-translate-y-0.5"
+                  className="mt-3 flex min-h-12 w-full items-center justify-between gap-3 whitespace-nowrap rounded-full bg-brand-yellow px-5 py-3 text-left text-[13px] font-bold sm:inline-flex sm:w-auto sm:justify-center sm:gap-4 sm:px-6 sm:text-center sm:text-base font-bold text-brand-ink transition-transform hover:-translate-y-0.5"
                 >
                   Parlons de votre avenir professionnel
                   <ArrowRight aria-hidden="true" className="size-4" />
@@ -501,7 +501,7 @@ export default function ProposPage() {
                 <p className="mt-6 text-base text-white/90">Prêt à donner un nouvel élan à votre vie professionnelle ?</p>
                 <Link
                   href="/#contact"
-                  className="mt-3 flex min-h-12 w-full items-center justify-between gap-4 rounded-full bg-brand-yellow px-6 py-3 text-left text-base sm:inline-flex sm:w-auto sm:justify-center sm:text-center font-bold text-brand-ink transition-transform hover:-translate-y-0.5"
+                  className="mt-3 flex min-h-12 w-full items-center justify-between gap-3 whitespace-nowrap rounded-full bg-brand-yellow px-5 py-3 text-left text-[13px] font-bold sm:inline-flex sm:w-auto sm:justify-center sm:gap-4 sm:px-6 sm:text-center sm:text-base font-bold text-brand-ink transition-transform hover:-translate-y-0.5"
                 >
                   Échangeons sur votre projet
                   <ArrowRight aria-hidden="true" className="size-4" />
@@ -562,7 +562,7 @@ export default function ProposPage() {
             </div>
             <Link
               href="/#contact"
-              className="flex min-h-14 w-full items-center justify-between gap-4 rounded-full border-2 border-brand-ink px-6 py-3 text-left sm:inline-flex sm:w-auto sm:justify-center sm:px-7 sm:text-center text-base font-bold transition-colors hover:bg-brand-ink hover:text-white"
+              className="flex min-h-14 w-full items-center justify-between gap-3 whitespace-nowrap rounded-full border-2 border-brand-ink px-5 py-3 text-left text-[13px] sm:inline-flex sm:w-auto sm:justify-center sm:px-7 sm:text-center font-bold transition-colors hover:bg-brand-ink hover:text-white sm:text-base"
             >
               Fiche contact & conférence en ligne
               <ArrowRight aria-hidden="true" className="size-4" />
