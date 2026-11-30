@@ -441,7 +441,7 @@ export default function ProposPage() {
                 <p className="mt-6 text-base text-white/90">Prêt à faire vos premiers pas dans le monde professionnel ?</p>
                 <Link
                   href="/#contact"
-                  className="mt-3 inline-flex min-h-12 items-center gap-4 whitespace-nowrap rounded-full bg-brand-yellow px-6 text-base font-bold text-brand-ink transition-transform hover:-translate-y-0.5"
+                  className="mt-3 flex min-h-12 w-full items-center justify-between gap-4 rounded-full bg-brand-yellow px-6 py-3 text-left text-base sm:inline-flex sm:w-auto sm:justify-center sm:text-center font-bold text-brand-ink transition-transform hover:-translate-y-0.5"
                 >
                   Parlons de votre avenir professionnel
                   <ArrowRight aria-hidden="true" className="size-4" />
@@ -501,7 +501,7 @@ export default function ProposPage() {
                 <p className="mt-6 text-base text-white/90">Prêt à donner un nouvel élan à votre vie professionnelle ?</p>
                 <Link
                   href="/#contact"
-                  className="mt-3 inline-flex min-h-12 items-center gap-4 whitespace-nowrap rounded-full bg-brand-yellow px-6 text-base font-bold text-brand-ink transition-transform hover:-translate-y-0.5"
+                  className="mt-3 flex min-h-12 w-full items-center justify-between gap-4 rounded-full bg-brand-yellow px-6 py-3 text-left text-base sm:inline-flex sm:w-auto sm:justify-center sm:text-center font-bold text-brand-ink transition-transform hover:-translate-y-0.5"
                 >
                   Échangeons sur votre projet
                   <ArrowRight aria-hidden="true" className="size-4" />
@@ -529,7 +529,7 @@ export default function ProposPage() {
           </p>
           <Link
             href="/#contact"
-            className="mt-8 inline-flex min-h-14 w-full items-center justify-between gap-7 whitespace-nowrap rounded-full bg-brand-yellow pl-7 pr-6 text-base font-bold text-brand-ink transition-transform hover:-translate-y-0.5 sm:w-auto sm:justify-center"
+            className="mt-8 inline-flex min-h-14 w-full items-center justify-between gap-7 rounded-full bg-brand-yellow pl-7 pr-6 text-base font-bold text-brand-ink transition-transform hover:-translate-y-0.5 sm:w-auto sm:justify-center"
           >
             Faisons connaissance
             <ArrowRight aria-hidden="true" className="size-4" />
@@ -554,7 +554,7 @@ export default function ProposPage() {
                 </li>
                 <li className="flex items-center gap-3">
                   <Mail aria-hidden="true" className="size-5 shrink-0" />
-                  <a className="underline underline-offset-4" href="mailto:contact@coaching4job.com">
+                  <a className="break-all underline underline-offset-4" href="mailto:contact@coaching4job.com">
                     contact@coaching4job.com
                   </a>
                 </li>
@@ -562,7 +562,7 @@ export default function ProposPage() {
             </div>
             <Link
               href="/#contact"
-              className="inline-flex min-h-14 items-center justify-center gap-4 whitespace-nowrap rounded-full border-2 border-brand-ink px-7 text-base font-bold transition-colors hover:bg-brand-ink hover:text-white"
+              className="flex min-h-14 w-full items-center justify-between gap-4 rounded-full border-2 border-brand-ink px-6 py-3 text-left sm:inline-flex sm:w-auto sm:justify-center sm:px-7 sm:text-center text-base font-bold transition-colors hover:bg-brand-ink hover:text-white"
             >
               Fiche contact & conférence en ligne
               <ArrowRight aria-hidden="true" className="size-4" />
