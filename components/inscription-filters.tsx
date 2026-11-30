@@ -10,10 +10,10 @@ type InscriptionFiltersProps = {
   status: string;
 };
 
-const statusOptions = [
+const statusOptions = [ 
   { value: "all", label: "Tous les statuts" },
   { value: "new", label: "Nouveau" },
-  { value: "to_contact", label: "À contacter" },
+  { value: "to_contact", label: "À contacter" }, 
   { value: "contacted", label: "Contacté" },
 ];
 
