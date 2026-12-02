@@ -11,6 +11,7 @@ import {
 
 const navigationLinks = [
   { href: "/propos", label: "À propos" },
+  { href: "/qui-sommes-nous", label: "Qui sommes-nous?" },
   { href: "/#methode", label: "Méthode" },
   { href: "/#accompagnements", label: "Accompagnements" },
   { href: "/#webinaire", label: "Webinaire" },

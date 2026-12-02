@@ -117,7 +117,7 @@ export default function AboutOwner() {
           </div>
 
           <Link
-            href="/propos"
+            href="/qui-sommes-nous"
             className="mt-8 inline-flex min-h-12 w-full items-center justify-between gap-6 whitespace-nowrap rounded-full border-2 border-brand-ink px-6 text-base font-bold text-brand-ink transition-colors hover:bg-brand-ink hover:text-white sm:w-fit sm:justify-center"
           >
             Découvrir notre histoire
