@@ -3,6 +3,7 @@ import Hero from "@/components/hero";
 import Webinar from "@/components/webinar";
 import Accompaniments from "@/components/accompaniments";
 import Method from "@/components/method";
+import AboutIntro from "@/components/about-intro";
 import AboutOwner from "@/components/about-owner";
 import SiteFooter from "@/layout/site-footer";
 import ContactForm from "@/components/contact-form";
@@ -51,6 +52,7 @@ export default function Home() {
       />
       <Component />
       <Hero />
+      <AboutIntro />
       <AboutOwner />
       <Method />
       <Accompaniments />
