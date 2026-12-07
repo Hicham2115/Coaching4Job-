@@ -19,7 +19,7 @@ const navigationLinks = [
 
 export default function Component() {
   return (
-    <header className="relative z-20 border-b-2 border-brand-ink/45 bg-white">
+    <header className="sticky top-0 z-30 border-b-2 border-brand-ink/45 bg-white">
       <div className="relative mx-auto flex h-16 max-w-[1320px] items-center gap-4 px-5 sm:px-8 xl:h-[76px] xl:px-14">
         <Link
           href="/#accueil"
@@ -54,7 +54,7 @@ export default function Component() {
           </NavigationMenuList>
         </NavigationMenu>
         <Link
-          className="ml-auto hidden h-10 shrink-0 whitespace-nowrap items-center justify-center gap-3 rounded-full bg-brand-yellow px-4 sm:inline-flex text-xs font-bold text-brand-ink transition-transform hover:-translate-y-0.5 xl:h-[46px] xl:min-w-[200px] xl:gap-5 xl:px-6 xl:text-sm"
+          className="ml-auto hidden h-10 shrink-0 whitespace-nowrap items-center justify-center gap-3 rounded-md bg-brand-yellow px-4 sm:inline-flex text-xs font-bold text-brand-ink transition-transform hover:-translate-y-0.5 xl:h-[46px] xl:min-w-[200px] xl:gap-5 xl:px-6 xl:text-sm"
           href="/#contact"
         >
           <span className="hidden sm:inline">Conférence en ligne</span>

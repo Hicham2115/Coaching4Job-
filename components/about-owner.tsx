@@ -11,8 +11,8 @@ const facts = [
 export default function AboutOwner() {
   return (
     <section
-      id="qui-suis-je"
-      className="scroll-mt-10 bg-white py-9 text-brand-ink sm:py-18 lg:py-20"
+      id="qui-sommes-nous"
+      className="scroll-mt-20 xl:scroll-mt-24 bg-white py-9 text-brand-ink sm:py-18 lg:py-20"
     >
       <div className="mx-auto grid max-w-[1800px] gap-0 px-4 sm:px-8 lg:grid-cols-[0.82fr_1.18fr] lg:px-8">
         <div className="relative min-h-[380px] overflow-hidden border border-brand-ink bg-brand-ink sm:min-h-[560px] lg:min-h-[680px]">
@@ -48,7 +48,7 @@ export default function AboutOwner() {
 
         <div className="flex flex-col justify-center border border-t-0 border-brand-ink px-5 py-7 sm:px-10 sm:py-14 lg:border-l-0 lg:border-t lg:px-14 xl:px-16">
           <p className="mb-5 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.16em] text-brand-muted sm:mb-7 sm:text-base">
-            Qui suis-je ?{" "}
+            Qui sommes-nous ?{" "}
             <span aria-hidden="true" className="h-px flex-1 bg-brand-ink" />
           </p>
           <h2 className="max-w-[760px] text-[clamp(1.75rem,3.4vw,3.5rem)] font-bold leading-[1.08] tracking-[-0.045em]">
@@ -118,7 +118,7 @@ export default function AboutOwner() {
 
           <Link
             href="/qui-sommes-nous"
-            className="mt-8 inline-flex min-h-12 w-full items-center justify-between gap-6 whitespace-nowrap rounded-full border-2 border-brand-ink px-6 text-base font-bold text-brand-ink transition-colors hover:bg-brand-ink hover:text-white sm:w-fit sm:justify-center"
+            className="mt-8 inline-flex min-h-12 w-full items-center justify-between gap-6 whitespace-nowrap rounded-md border-2 border-brand-ink px-6 text-base font-bold text-brand-ink transition-colors hover:bg-brand-ink hover:text-white sm:w-fit sm:justify-center"
           >
             Découvrir notre histoire
             <ArrowRight aria-hidden="true" className="size-4" />

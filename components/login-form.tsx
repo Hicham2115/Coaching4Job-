@@ -163,7 +163,7 @@ export default function LoginForm() {
               type="submit"
               disabled={isSubmitting}
               aria-busy={isSubmitting}
-              className="h-12 w-full rounded-sm bg-brand-yellow text-sm font-bold text-brand-ink hover:bg-brand-yellow/85 disabled:cursor-wait disabled:opacity-75"
+              className="h-12 w-full rounded-md bg-brand-yellow text-sm font-bold text-brand-ink hover:bg-brand-yellow/85 disabled:cursor-wait disabled:opacity-75"
             >
               {isSubmitting ? (
                 <>

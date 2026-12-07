@@ -111,7 +111,7 @@ export default function ContactForm() {
           </a>
           <div
             aria-hidden="true"
-            className="mt-10 hidden h-1 w-28 bg-brand-yellow lg:block"
+            className="mt-4 hidden h-1 w-28 bg-brand-yellow lg:block"
           />
         </div>
 
@@ -317,7 +317,7 @@ export default function ContactForm() {
               en ligne.
             </p>
             <button
-              className="group inline-flex min-h-12 w-full items-center justify-center gap-3 bg-brand-yellow px-4 text-sm font-semibold text-brand-ink transition-colors duration-200 hover:bg-brand-ink hover:text-white motion-reduce:transition-none cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-ink disabled:cursor-wait disabled:hover:bg-brand-yellow disabled:hover:text-brand-ink disabled:opacity-70 sm:w-auto sm:px-5"
+              className="group inline-flex min-h-12 w-full items-center justify-center gap-3 rounded-md bg-brand-yellow px-4 text-sm font-semibold text-brand-ink transition-colors duration-200 hover:bg-brand-ink hover:text-white motion-reduce:transition-none cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-ink disabled:cursor-wait disabled:hover:bg-brand-yellow disabled:hover:text-brand-ink disabled:opacity-70 sm:w-auto sm:px-5"
               disabled={isSaving}
               type="submit"
             >
@@ -356,7 +356,7 @@ export default function ContactForm() {
                 Votre demande a bien été enregistrée. Notre équipe vous
                 contactera prochainement.
               </Dialog.Description>
-              <Dialog.Close className="mt-6 inline-flex min-h-11 w-full cursor-pointer items-center justify-center bg-brand-yellow px-5 text-sm font-semibold text-brand-ink transition-colors hover:bg-brand-ink hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-ink sm:w-auto">
+              <Dialog.Close className="mt-6 inline-flex min-h-11 w-full cursor-pointer items-center justify-center rounded-md bg-brand-yellow px-5 text-sm font-semibold text-brand-ink transition-colors hover:bg-brand-ink hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-ink sm:w-auto">
                 Fermer
               </Dialog.Close>
             </Dialog.Popup>

@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function Method() {
   return (
-  <section id="methode" className="scroll-mt-10 overflow-x-clip bg-white">
+  <section id="methode" className="scroll-mt-20 xl:scroll-mt-24overflow-x-clip bg-white">
     <div className="mx-auto max-w-[1360px] px-5 sm:px-10 lg:px-12 xl:px-16">
       <div className="grid gap-0 py-10 sm:py-14 lg:grid-cols-[1fr_1.1fr] lg:items-center lg:gap-8 lg:py-14 xl:gap-10">
         <div className="relative z-10 order-2 -mt-8 mx-2 border border-brand-ink/10 bg-white/95 p-5 shadow-[0_14px_36px_rgba(17,17,17,0.08)] backdrop-blur-sm sm:-mt-12 sm:mx-6 sm:p-8 md:mx-12 lg:order-1 lg:mx-0 lg:mt-0 lg:border-0 lg:bg-transparent lg:p-0 lg:shadow-none lg:backdrop-blur-none lg:pr-2">

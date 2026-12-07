@@ -18,8 +18,9 @@ export default function MobileMenu({ links }: { links: NavLink[] }) {
         <button
           type="button"
           aria-label="Ouvrir le menu"
-          className="inline-flex size-11 shrink-0 items-center justify-center max-sm:ml-auto rounded-full bg-brand-yellow text-brand-ink transition-transform hover:scale-105 active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-ink xl:hidden"
+          className="inline-flex h-11 shrink-0 items-center justify-center gap-2 max-sm:ml-auto rounded-md bg-brand-yellow pl-4 pr-3 text-sm font-bold text-brand-ink transition-transform hover:scale-105 active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-ink xl:hidden"
         >
+          <span aria-hidden="true">Menu</span>
           <Menu aria-hidden="true" className="size-5" />
         </button>
       </Dialog.Trigger>
@@ -45,7 +46,7 @@ export default function MobileMenu({ links }: { links: NavLink[] }) {
               <button
                 type="button"
                 aria-label="Fermer le menu"
-                className="inline-flex size-11 items-center justify-center rounded-full bg-brand-soft text-brand-ink transition-colors hover:bg-brand-ink hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-ink"
+                className="inline-flex size-11 items-center justify-center rounded-md bg-brand-soft text-brand-ink transition-colors hover:bg-brand-ink hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-ink"
               >
                 <X aria-hidden="true" className="size-5" />
               </button>
@@ -86,7 +87,7 @@ export default function MobileMenu({ links }: { links: NavLink[] }) {
             <Link
               href="/#contact"
               onClick={close}
-              className="flex min-h-12 items-center justify-between rounded-full bg-brand-yellow px-6 text-sm font-bold text-brand-ink"
+              className="flex min-h-12 items-center justify-between rounded-md bg-brand-yellow px-6 text-sm font-bold text-brand-ink"
             >
               Conférence en ligne
               <ArrowRight aria-hidden="true" className="size-4" />

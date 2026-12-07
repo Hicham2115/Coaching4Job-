@@ -4,7 +4,6 @@ import Webinar from "@/components/webinar";
 import Accompaniments from "@/components/accompaniments";
 import Method from "@/components/method";
 import AboutOwner from "@/components/about-owner";
-import ConferenceCta from "@/components/conference-cta";
 import SiteFooter from "@/layout/site-footer";
 import ContactForm from "@/components/contact-form";
 import StickyCta from "@/components/sticky-cta";
@@ -52,11 +51,10 @@ export default function Home() {
       />
       <Component />
       <Hero />
+      <AboutOwner />
+      <Method />
       <Accompaniments />
       <Webinar />
-      <Method />
-      {/* <ConferenceCta /> */}
-      <AboutOwner />
       <ContactForm />
       <StickyCta />
       <SiteFooter />

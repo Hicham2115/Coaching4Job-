@@ -29,7 +29,7 @@ export default function StickyCta() {
       href="/#contact"
       aria-hidden={hidden}
       tabIndex={hidden ? -1 : 0}
-      className={`fixed bottom-5 right-5 z-40 inline-flex min-h-12 items-center gap-3 whitespace-nowrap rounded-full bg-brand-yellow px-6 text-sm font-bold text-brand-ink shadow-lg transition-all hover:-translate-y-0.5 sm:bottom-8 sm:right-8 sm:min-h-14 sm:px-7 sm:text-base ${
+      className={`fixed bottom-5 right-5 z-40 inline-flex min-h-12 items-center gap-3 whitespace-nowrap rounded-md bg-brand-yellow px-6 text-sm font-bold text-brand-ink shadow-lg transition-all hover:-translate-y-0.5 sm:bottom-8 sm:right-8 sm:min-h-14 sm:px-7 sm:text-base ${
         hidden ? "pointer-events-none translate-y-4 opacity-0" : ""
       }`}
     >

@@ -7,7 +7,7 @@ export default function Accompaniments() {
   return (
   <section
     id="accompagnements"
-    className="scroll-mt-10 bg-white pb-16 sm:pb-20 lg:pb-24"
+    className="scroll-mt-20 xl:scroll-mt-24 bg-white pb-16 sm:pb-20 lg:pb-24"
   >
     <div className="mx-auto max-w-[1360px] px-6 sm:px-10 lg:px-16">
       <div className="border-t-2 border-brand-ink/65 pt-12 sm:pt-14">
@@ -54,7 +54,7 @@ export default function Accompaniments() {
               <Link
                 href={`/accompagnements/${path.slug}`}
                 aria-label={`Découvrir l’accompagnement : ${path.title}`}
-                className="inline-flex size-10 shrink-0 items-center justify-center rounded-full border border-brand-ink text-brand-ink transition-colors hover:bg-brand-yellow"
+                className="inline-flex size-10 shrink-0 items-center justify-center rounded-md border border-brand-ink text-brand-ink transition-colors hover:bg-brand-yellow"
               >
                 <ArrowRight aria-hidden="true" className="size-4" />
               </Link>
