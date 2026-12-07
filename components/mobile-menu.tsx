@@ -67,12 +67,12 @@ export default function MobileMenu({ links }: { links: NavLink[] }) {
                   <Link
                     href={link.href}
                     onClick={close}
-                    className="group flex items-center gap-4 py-4 text-2xl font-bold tracking-[-0.04em] transition-colors hover:text-brand-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-ink"
+                    className="group flex items-center gap-4 py-4 text-xl font-bold sm:text-2xl tracking-[-0.04em] transition-colors hover:text-brand-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-ink"
                   >
                     <span className="flex size-7 shrink-0 items-center justify-center bg-brand-yellow text-xs font-bold">
                       {index + 1}
                     </span>
-                    <span className="flex-1">{link.label}</span>
+                    <span className="flex-1 whitespace-nowrap">{link.label}</span>
                     <ArrowRight
                       aria-hidden="true"
                       className="size-5 -translate-x-1 opacity-0 transition-all group-hover:translate-x-0 group-hover:opacity-100"
