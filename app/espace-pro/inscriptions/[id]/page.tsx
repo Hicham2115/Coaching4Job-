@@ -87,12 +87,13 @@ async function InscriptionDetail({
             aria-label="Coaching 4 Job, vue d’ensemble"
           >
             <Image
-              src="/images/coaching4job-logo.png"
+              src="/images/coaching4job-wordmark.png"
               alt="Coaching 4 Job"
-              width={2148}
-              height={818}
+              width={2560}
+              height={532}
               priority
-              className="h-[52px] w-auto"
+              sizes="200px"
+              className="h-[30px] w-auto sm:h-[36px]"
             />
           </Link>
           <nav

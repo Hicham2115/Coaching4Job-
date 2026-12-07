@@ -111,12 +111,13 @@ async function InscriptionsContent({
         <div className="mx-auto flex min-h-[68px] max-w-[1440px] items-center justify-between gap-5 px-5 sm:px-8">
           <Link href="/espace-pro/tableau-de-bord" aria-label="Coaching 4 Job, vue d’ensemble">
             <Image
-              src="/images/coaching4job-logo.png"
+              src="/images/coaching4job-wordmark.png"
               alt="Coaching 4 Job"
-              width={2148}
-              height={818}
+              width={2560}
+              height={532}
               priority
-              className="h-[52px] w-auto"
+              sizes="200px"
+              className="h-[30px] w-auto sm:h-[36px]"
             />
           </Link>
           <nav aria-label="Navigation de l’espace pro" className="hidden h-full items-center gap-8 lg:flex">
